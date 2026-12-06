@@ -1,0 +1,47 @@
+﻿# Dependencies
+**/node_modules/
+
+# Frontend build
+**/dist/
+**/dist-ssr/
+**/.vite/
+
+# Java / Maven
+**/target/
+**/build/
+*.class
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local configuration and logs
+**/application-local.properties
+**/startup.log
+
+# Generated tooling files
+.github/modernize/
+
+# Local backups (keep them on disk, exclude from Git)
+**/backup-frontend/
+**/*.backup*
+**/*.before-*
+**/*~
+
